@@ -1,0 +1,73 @@
+== E2 main: 300 test instances ==
+p=1 pen_provable  P_feas 0.500 | P_opt/random   0.55 [0.54,0.56] | given feasible   1.11 | gap_norm 0.973 | TTS99 med     4487 | beats random on 0% | best64 gap 12.59% | evals 863
+p=1 pen_safe      P_feas 0.378 | P_opt/random   0.76 [0.74,0.79] | given feasible   2.07 | gap_norm 0.819 | TTS99 med     3142 | beats random on 13% | best64 gap 11.01% | evals 785
+p=1 pen_tuned     P_feas 0.237 | P_opt/random   0.78 [0.75,0.81] | given feasible   3.52 | gap_norm 0.680 | TTS99 med     2794 | beats random on 28% | best64 gap 11.40% | evals 692
+p=1 xy_ring       P_feas 1.000 | P_opt/random   4.43 [4.03,4.85] | given feasible   4.43 | gap_norm 0.583 | TTS99 med      587 | beats random on 97% | best64 gap 2.28% | evals 449
+p=1 xy_complete   P_feas 1.000 | P_opt/random   9.26 [8.35,10.21] | given feasible   9.26 | gap_norm 0.439 | TTS99 med      232 | beats random on 99% | best64 gap 0.62% | evals 881
+p=2 pen_provable  P_feas 0.587 | P_opt/random   0.69 [0.67,0.70] | given feasible   1.19 | gap_norm 0.957 | TTS99 med     3453 | beats random on 3% | best64 gap 11.09% | evals 898
+p=2 pen_safe      P_feas 0.320 | P_opt/random   1.72 [1.57,1.90] | given feasible   5.57 | gap_norm 0.567 | TTS99 med     1313 | beats random on 68% | best64 gap 6.37% | evals 895
+p=2 pen_tuned     P_feas 0.192 | P_opt/random   1.91 [1.69,2.17] | given feasible  11.10 | gap_norm 0.423 | TTS99 med     1128 | beats random on 71% | best64 gap 6.36% | evals 896
+p=2 xy_ring       P_feas 1.000 | P_opt/random   6.70 [5.94,7.59] | given feasible   6.70 | gap_norm 0.482 | TTS99 med      360 | beats random on 95% | best64 gap 1.33% | evals 947
+p=2 xy_complete   P_feas 1.000 | P_opt/random  14.15 [12.54,15.94] | given feasible  14.15 | gap_norm 0.356 | TTS99 med      136 | beats random on 99% | best64 gap 0.20% | evals 959
+p=3 pen_provable  P_feas 0.641 | P_opt/random   0.78 [0.76,0.80] | given feasible   1.24 | gap_norm 0.951 | TTS99 med     3228 | beats random on 12% | best64 gap 10.70% | evals 959
+p=3 pen_safe      P_feas 0.342 | P_opt/random   2.41 [2.14,2.71] | given feasible   7.29 | gap_norm 0.498 | TTS99 med      870 | beats random on 81% | best64 gap 4.94% | evals 959
+p=3 pen_tuned     P_feas 0.219 | P_opt/random   2.71 [2.33,3.15] | given feasible  13.83 | gap_norm 0.367 | TTS99 med      825 | beats random on 80% | best64 gap 4.58% | evals 954
+p=3 xy_ring       P_feas 1.000 | P_opt/random   8.25 [6.99,9.62] | given feasible   8.25 | gap_norm 0.421 | TTS99 med      275 | beats random on 92% | best64 gap 0.90% | evals 960
+p=3 xy_complete   P_feas 1.000 | P_opt/random  19.70 [17.49,22.22] | given feasible  19.70 | gap_norm 0.302 | TTS99 med      102 | beats random on 100% | best64 gap 0.08% | evals 960
+p=1 xy_complete / pen_tuned  P_opt      ratio   11.87  wins 99%  Holm p=1.4e-48
+p=1 xy_complete / pen_tuned  P_opt|feas ratio    2.63  wins 96%  Holm p=1.4e-45
+p=1 xy_ring / pen_tuned  P_opt      ratio    5.69  wins 97%  Holm p=4.9e-49
+p=1 xy_ring / pen_tuned  P_opt|feas ratio    1.26  wins 61%  Holm p=3.9e-06
+p=1 xy_complete / xy_ring    P_opt      ratio    2.09  wins 82%  Holm p=1.8e-31
+p=1 xy_complete / xy_ring    P_opt|feas ratio    2.09  wins 82%  Holm p=1.8e-31
+p=1 xy_complete / pen_safe   P_opt      ratio   12.11  wins 99%  Holm p=1.2e-48
+p=1 xy_complete / pen_safe   P_opt|feas ratio    4.46  wins 98%  Holm p=1.2e-47
+p=1 pen_tuned / pen_safe   P_opt      ratio    1.02  wins 57%  Holm p=6.3e-03
+p=1 pen_tuned / pen_safe   P_opt|feas ratio    1.70  wins 89%  Holm p=2.2e-40
+p=2 xy_complete / pen_tuned  P_opt      ratio    7.39  wins 99%  Holm p=3.1e-48
+p=2 xy_complete / pen_tuned  P_opt|feas ratio    1.27  wins 67%  Holm p=4.6e-13
+p=2 xy_ring / pen_tuned  P_opt      ratio    3.50  wins 84%  Holm p=4.1e-34
+p=2 xy_ring / pen_tuned  P_opt|feas ratio    0.60  wins 37%  Holm p=1.6e-09
+p=2 xy_complete / xy_ring    P_opt      ratio    2.11  wins 75%  Holm p=4.5e-22
+p=2 xy_complete / xy_ring    P_opt|feas ratio    2.11  wins 75%  Holm p=4.5e-22
+p=2 xy_complete / pen_safe   P_opt      ratio    8.21  wins 99%  Holm p=3.1e-48
+p=2 xy_complete / pen_safe   P_opt|feas ratio    2.54  wins 90%  Holm p=3.6e-41
+p=2 pen_tuned / pen_safe   P_opt      ratio    1.11  wins 66%  Holm p=3.7e-08
+p=2 pen_tuned / pen_safe   P_opt|feas ratio    1.99  wins 88%  Holm p=2.9e-39
+p=3 xy_complete / pen_tuned  P_opt      ratio    7.26  wins 100%  Holm p=1.8e-49
+p=3 xy_complete / pen_tuned  P_opt|feas ratio    1.42  wins 69%  Holm p=2.3e-16
+p=3 xy_ring / pen_tuned  P_opt      ratio    3.04  wins 80%  Holm p=1.1e-22
+p=3 xy_ring / pen_tuned  P_opt|feas ratio    0.60  wins 43%  Holm p=1.1e-05
+p=3 xy_complete / xy_ring    P_opt      ratio    2.39  wins 71%  Holm p=1.6e-17
+p=3 xy_complete / xy_ring    P_opt|feas ratio    2.39  wins 71%  Holm p=1.6e-17
+p=3 xy_complete / pen_safe   P_opt      ratio    8.16  wins 100%  Holm p=1.8e-49
+p=3 xy_complete / pen_safe   P_opt|feas ratio    2.70  wins 87%  Holm p=2.2e-40
+p=3 pen_tuned / pen_safe   P_opt      ratio    1.12  wins 61%  Holm p=5.6e-06
+p=3 pen_tuned / pen_safe   P_opt|feas ratio    1.90  wins 85%  Holm p=2.6e-35
+
+== log-decomposition of XY-complete advantage over pen_tuned: share from feasibility vs from optimising better ==
+p=1 feasibility x4.51  quality x2.63  share feasibility 61%
+p=2 feasibility x5.80  quality x1.27  share feasibility 88%
+p=3 feasibility x5.10  quality x1.42  share feasibility 82%
+
+== Scaling: TTS99 ~ N^a, N=C(n,k); (QAOA counted in final-circuit shots only, training excluded) ==
+pen_provable  p=1 exponent 1.03 [1.02,1.04]  median 4487
+pen_provable  p=3 exponent 1.04 [1.03,1.05]  median 3228
+pen_safe      p=1 exponent 0.95 [0.93,0.96]  median 3142
+pen_safe      p=3 exponent 0.71 [0.65,0.76]  median 870
+pen_tuned     p=1 exponent 0.91 [0.89,0.93]  median 2794
+pen_tuned     p=3 exponent 0.55 [0.47,0.61]  median 825
+xy_ring       p=1 exponent 0.84 [0.80,0.90]  median 587
+xy_ring       p=3 exponent 0.78 [0.70,0.86]  median 275
+xy_complete   p=1 exponent 0.75 [0.70,0.79]  median 232
+xy_complete   p=3 exponent 0.68 [0.62,0.73]  median 102
+random            exponent 1.00 [1.00,1.00]  median 2277 (objective evaluations)
+ls                exponent 0.42 [0.39,0.45]  median 144 (objective evaluations)
+sa100             exponent 0.51 [0.50,0.53]  median 325 (objective evaluations)
+sa200             exponent 0.37 [0.34,0.39]  median 313 (objective evaluations)
+sa25              exponent 0.71 [0.68,0.74]  median 495 (objective evaluations)
+sa400             exponent 0.19 [0.17,0.21]  median 400 (objective evaluations)
+sa50              exponent 0.61 [0.59,0.63]  median 385 (objective evaluations)
+greedy optimal on 59% ; median evals 42; worst gap 29%
+
+Training cost: median evals {1: 807.0, 2: 941.0, 3: 960.0} x 1024 shots vs largest feasible set 12870

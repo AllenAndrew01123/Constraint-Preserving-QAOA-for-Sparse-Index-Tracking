@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# macOS and Office temp files
+.DS_Store
+~$*
+
+# equation images, redrawn by ppt/build_deck.py
+ppt/assets/eq_*.png
